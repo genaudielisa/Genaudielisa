@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**genaudielisa/Genaudielisa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hallo, ich bin Lisa 👋
 
-Here are some ideas to get you started:
+Ich interessiere mich besonders für **IT-Security** und lerne gerade Programmieren mit **Python**.
+Im Moment besuche ich einen IT-Kurs (Software-Coding & IT-Security) und suche eine **IT-Lehrstelle mit Matura**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Meine Projekte
+| Projekt | Worum es geht |
+|---|---|
+| [Passwort-Prüfer](https://github.com/genaudielisa/Passwort-Pr-fer-) | Prüft, wie sicher ein Passwort ist, und gibt Tipps |
+| [Passwort-Generator](https://github.com/genaudielisa/Passwort-Generator) | Erzeugt sichere Zufallspasswörter mit `secrets` |
+| [Netzwerk-Scanner](https://github.com/genaudielisa/Netzwerk-Scanner) | Findet erreichbare Geräte im eigenen Netzwerk |
+
+## 📚 Was ich gerade lerne
+- Python (Funktionen, Module, Fehlerbehandlung)
+- Grundlagen der IT-Security
+- Webdesign und KI-Grundlagen
