@@ -10,6 +10,8 @@ Im Moment besuche ich einen IT-Kurs (Software-Coding & IT-Security) und suche ei
 | [Passwort-Prüfer](https://github.com/genaudielisa/Passwort-Pr-fer-) | Prüft, wie sicher ein Passwort ist, und gibt Tipps |
 | [Passwort-Generator](https://github.com/genaudielisa/Passwort-Generator) | Erzeugt sichere Zufallspasswörter mit `secrets` |
 | [Netzwerk-Scanner](https://github.com/genaudielisa/Netzwerk-Scanner) | Findet erreichbare Geräte im eigenen Netzwerk |
+| [Netzwerk-Scanner](https://github.com/genaudielisa/Netzwerk-Scanner) | Findet erreichbare Geräte im eigenen Netzwerk |
+| [Backup](https://github.com/genaudielisa/Backup) | Sichert einen Ordner als ZIP und löscht alte Backups automatisch |
 
 ## 📚 Was ich gerade lerne
 - Python (Funktionen, Module, Fehlerbehandlung)
