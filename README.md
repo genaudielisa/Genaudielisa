@@ -2,7 +2,7 @@
 # Hallo, ich bin Lisa 👋
 
 Ich interessiere mich besonders für **IT-Security** und lerne gerade Programmieren mit **Python**.
-Im Moment besuche ich einen IT-Kurs (Software-Coding & IT-Security) und suche eine **IT-Lehrstelle mit Matura**.
+Im Moment besuche ich einen IT-Kurs (Software-Coding & IT-Security) 
 
 ## 🛠️ Meine Projekte
 | Projekt | Worum es geht |
